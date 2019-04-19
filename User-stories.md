@@ -1,5 +1,3 @@
-# User stories
-
 - [Camille, checklist checker](#camille)
 - [Alex, checklist template maker](#alex)
 - [Charlie, user & group manager](#charlie)
