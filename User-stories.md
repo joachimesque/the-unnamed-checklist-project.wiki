@@ -19,6 +19,7 @@ Camille souhaite remplir une checklist et la partager avec ses collègues, pour 
 10. [Groupe : copie d'une Checklist de son profil vers un groupe](#camille-10)
 11. [Groupe : copie d'une Checklist d'un groupe vers son profil](#camille-11)
 12. [Utilisation de la Checklist dans un contexte d'intégration continue](#camille-12)
+13. Création de tickets (JIRA, etc.) depuis la checklist
 
 ### <a id="camille-1">1.</a> Création de compte & accès au Dashboard
 
@@ -162,6 +163,8 @@ Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leu
 3. [Ajout d'une personne non inscrite](#charlie-3)
 4. [Retrait d'une personne d'un groupe](#charlie-4)
 5. [Gestion des droits des personnes dans un groupe](#charlie-5)
+6. Paramétrage de l'intégration continue
+7. Paramétrage de l'intégration à des systèmes de tickets (JIRA, etc.)
 
 ### <a id="charlie-1">1.</a> Création d'un groupe
 
