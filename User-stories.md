@@ -1,7 +1,7 @@
 - [Camille, checklist checker](#camille)
 - [Alex, checklist template maker](#alex)
 - [Charlie, user & group manager](#charlie)
-- Sacha, admin
+- [Sasha, admin](#sasha)
 
 ## Camille, checklist checker <a id="camille"></a>
 
@@ -176,3 +176,4 @@ Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leu
 
 ### <a id="charlie-5">5.</a> Gestion des droits des personnes dans un groupe
 
+## Sasha, admin <a id="sasha"></a>
