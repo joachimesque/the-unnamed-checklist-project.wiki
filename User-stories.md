@@ -163,8 +163,6 @@ Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leu
 3. [Ajout d'une personne non inscrite](#charlie-3)
 4. [Retrait d'une personne d'un groupe](#charlie-4)
 5. [Gestion des droits des personnes dans un groupe](#charlie-5)
-6. Paramétrage de l'intégration continue
-7. Paramétrage de l'intégration à des systèmes de tickets (JIRA, etc.)
 
 ### <a id="charlie-1">1.</a> Création d'un groupe
 
@@ -177,3 +175,6 @@ Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leu
 ### <a id="charlie-5">5.</a> Gestion des droits des personnes dans un groupe
 
 ## Sasha, admin <a id="sasha"></a>
+
+1. Paramétrage de l'intégration continue
+2. Paramétrage de l'intégration à des systèmes de tickets (JIRA, etc.)
