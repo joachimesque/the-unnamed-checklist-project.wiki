@@ -1,9 +1,9 @@
 # User stories
 
-[Camille, checklist checker](#camille)
-[Alex, checklist template maker](#alex)
-[Charlie, user & group manager](#charlie)
-Sacha, admin
+- [Camille, checklist checker](#camille)
+- [Alex, checklist template maker](#alex)
+- [Charlie, user & group manager](#charlie)
+- Sacha, admin
 
 ## Camille, checklist checker <a id="camille"></a>
 
