@@ -19,7 +19,7 @@ Camille souhaite remplir une checklist et la partager avec ses collègues, pour 
 10. [Groupe : copie d'une Checklist de son profil vers un groupe](#camille-10)
 11. [Groupe : copie d'une Checklist d'un groupe vers son profil](#camille-11)
 12. [Utilisation de la Checklist dans un contexte d'intégration continue](#camille-12)
-13. Création de tickets (JIRA, etc.) depuis la checklist
+13. [Création de tickets (JIRA, etc.) depuis la Checklist](#camille-13)
 
 ### <a id="camille-1">1.</a> Création de compte & accès au Dashboard
 
@@ -125,6 +125,8 @@ Une Checklist peut être publique ou privée.
 ### <a id="camille-12">12.</a> Utilisation de la Checklist dans un contexte d'intégration continue
 
 (cf. intégration à Github via https://developer.github.com/webhooks/)
+
+### <a id="camille-13">13.</a> Création de tickets (JIRA, etc.) depuis la Checklist
 
 ## Alex, checklist template maker <a id="alex"></a>
 
