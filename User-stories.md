@@ -329,19 +329,21 @@ Les types de champs disponibles sont :
 
 Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leur donner des droits
 
-1. [Création d'un groupe](#charlie-1)
-2. [Ajout d'une personne utilisant déjà l'outil](#charlie-2)
-3. [Ajout d'une personne non inscrite](#charlie-3)
-4. [Retrait d'une personne d'un groupe](#charlie-4)
+1. [Création d’un groupe](#charlie-1)
+2. [Ajout d’une personne utilisant déjà l’outil](#charlie-2)
+3. [Ajout d’une personne non inscrite](#charlie-3)
+4. [Retrait d’une personne d’un groupe](#charlie-4)
 5. [Gestion des droits des personnes dans un groupe](#charlie-5)
+6. [Paramétrage de l’intégration continue](#charlie-6)
+7. [Paramétrage de l’intégration à des systèmes de tickets (JIRA, etc.)](#charlie-7)
 
-### <a id="charlie-1">1.</a> Création d'un groupe
+### <a id="charlie-1">1.</a> Création d’un groupe
 
-### <a id="charlie-2">2.</a> Ajout d'une personne utilisant déjà l'outil
+### <a id="charlie-2">2.</a> Ajout d’une personne utilisant déjà l’outil
 
-### <a id="charlie-3">3.</a> Ajout d'une personne non inscrite
+### <a id="charlie-3">3.</a> Ajout d’une personne non inscrite
 
-### <a id="charlie-4">4.</a> Retrait d'une personne d'un groupe
+### <a id="charlie-4">4.</a> Retrait d’une personne d’un groupe
 
 ### <a id="charlie-5">5.</a> Gestion des droits des personnes dans un groupe
 
