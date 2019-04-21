@@ -1,5 +1,5 @@
 - [Noor, checklist checker](#noor)
-- [Alex, checklist template maker](#alex)
+- [Alex, template maker](#alex)
 - [Charlie, user & group manager](#charlie)
 
 ## Noor, checklist checker <a id="noor"></a>
@@ -189,7 +189,7 @@ Lors de la notation d’une Checklist, lorsqu’un critère n’a pas une note d
 
 ---
 
-## Alex, checklist template maker <a id="alex"></a>
+## Alex, template maker <a id="alex"></a>
 
 Alex souhaite créer des Gabarits de Checklists.
 
@@ -240,7 +240,7 @@ Au clic du bouton "Supprimer le critère", un dialogue de confirmation apparait.
 
 Alex souhaite utiliser un Référentiel (ensemble de critères) au format CSV (Voir compatibilité XLSX/ODS en évolution), pour pouvoir générer ses gabarits.
 
-La page de "Ajout d'un Référentiel" est accédée en cliquant sur le bouton "Ajouter un Référentiel", et elle affiche :
+La page de "Ajout d’un Référentiel" est accédée en cliquant sur le bouton "Ajouter un Référentiel", et elle affiche :
 
 - un champ "Nom du Référentiel"
 - un champ "Uploader le Référentiel"
@@ -288,21 +288,21 @@ Le service propose plusieurs Notations par défaut. Les notations  peuvent être
 
 #### Indice de seuil
 
-L'indice de seuil permet d'indiquer le statut de la Note par rapport au reste de la Notation, une seule Note peut avoir l'indice *conformité nulle* ou *conformité totale*, le reste des Notes peuvent ne pas avoir d'indice. L'indice de seuil *conformité suffisante* donne la possibilité de permettre qu'un Critère qui n'a pas une note *conformité totale* ne rende pas une Checklist *non conforme*.
+L’indice de seuil permet d’indiquer le statut de la Note par rapport au reste de la Notation, une seule Note peut avoir l’indice *conformité nulle* ou *conformité totale*, le reste des Notes peuvent ne pas avoir d’indice. L’indice de seuil *conformité suffisante* donne la possibilité de permettre qu’un Critère qui n’a pas une note *conformité totale* ne rende pas une Checklist *non conforme*.
 
 Un Critère qui reçoit une Note ayant un indice *conformité nulle* va rendre le statut de la Checklist *non conforme*.
 
-Un Critère qui reçoit une Note ayant un indice *conformité suffisante* ne rendra pas le statut de la Checklist *non conforme*. C'est à appliquer par exemple à la Note "Non Applicable" — la vérification n'indique pas de réussite, mais pas de non-conformité.
+Un Critère qui reçoit une Note ayant un indice *conformité suffisante* ne rendra pas le statut de la Checklist *non conforme*. C’est à appliquer par exemple à la Note "Non Applicable" — la vérification n’indique pas de réussite, mais pas de non-conformité.
 
 ### <a id="alex-8">8.</a> Gestion des Schémas
 
-Pour la notation d'une Checklist, la personne qui note (Noor) peut avoir besoin de champs spécifiques qui vont l'aider. Par exemple, un champ *Test* pour décrire le processus de test, un champ *Screenshot* pour avoir un aperçu graphique…
+Pour la notation d’une Checklist, la personne qui note (Noor) peut avoir besoin de champs spécifiques qui vont l’aider. Par exemple, un champ *Test* pour décrire le processus de test, un champ *Screenshot* pour avoir un aperçu graphique…
 
-Alex peut ajouter ou supprimer ces champs en fonction du besoin. Cet ensemble de champs est un Schéma. Un Schéma s'applique à un Gabarit, plusieurs Gabarits peuvent se baser sur le même Schéma.
+Alex peut ajouter ou supprimer ces champs en fonction du besoin. Cet ensemble de champs est un Schéma. Un Schéma s’applique à un Gabarit, plusieurs Gabarits peuvent se baser sur le même Schéma.
 
 Le service propose plusieurs Schémas par défaut, les Schémas peuvent être Créés / Dupliqués / Supprimés (si pas par défaut) / Modifiés (si pas par défaut).
 
-#### Création ou Modification d'un Schéma
+#### Création ou Modification d’un Schéma
 
 La liste des Champs se présente sous forme de colonne, chaque ligne affiche
 
@@ -338,6 +338,18 @@ Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leu
 
 ### <a id="charlie-1">1.</a> Création d’un groupe
 
+Charlie clique sur "Créer un groupe" dans sa liste d’espaces.
+
+Un écran apparait avec les champs :
+
+- Nom du groupe
+- Description
+- Public / Privé
+
+Après validation, la page suivante affiche la possibilité d’inviter des membres.
+
+Suite à ça, le Dashboard du groupe s’affiche, avec l’option de créer des nouveaux gabarits, etc.
+
 ### <a id="charlie-2">2.</a> Ajout d’une personne utilisant déjà l’outil
 
 ### <a id="charlie-3">3.</a> Ajout d’une personne non inscrite
@@ -346,7 +358,16 @@ Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leu
 
 ### <a id="charlie-5">5.</a> Gestion des droits des personnes dans un groupe
 
+Dans un groupe, chaque membre peut être :
+
+- admin (tous les droits)
+- gabarit maker (peut créer / éditer / supprimer des Gabarits et ses propres Checklists et contribuer aux checklists du groupe)
+- checklist checker (peut créer / éditer / supprimer ses propres Checklists et contribuer aux checklists du groupe)
+
 ### <a id="charlie-6">6.</a> Paramétrage de l’intégration continue
+
+(à voir)
 
 ### <a id="charlie-7">7.</a> Paramétrage de l’intégration à des systèmes de tickets
 
+(à voir)
