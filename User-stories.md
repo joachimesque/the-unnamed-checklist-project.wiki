@@ -1,7 +1,6 @@
 - [Noor, checklist checker](#noor)
 - [Alex, checklist template maker](#alex)
 - [Charlie, user & group manager](#charlie)
-- [Hikari, admin](#hikari)
 
 ## Noor, checklist checker <a id="noor"></a>
 
@@ -347,7 +346,7 @@ Charlie souhaite ajouter et retirer des utilisateur·ices de son équipe, et leu
 
 ### <a id="charlie-5">5.</a> Gestion des droits des personnes dans un groupe
 
-## Hikari, admin <a id="hikari"></a>
+### <a id="charlie-6">6.</a> Paramétrage de l’intégration continue
 
-1. Paramétrage de l'intégration continue
-2. Paramétrage de l'intégration à des systèmes de tickets (JIRA, etc.)
+### <a id="charlie-7">7.</a> Paramétrage de l’intégration à des systèmes de tickets
+
