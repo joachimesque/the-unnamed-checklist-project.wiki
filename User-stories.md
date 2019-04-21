@@ -192,34 +192,136 @@ Lors de la notation d'une Checklist, lorsqu'un critère n'a pas une note de Conf
 
 ## Alex, checklist template maker <a id="alex"></a>
 
-Alex souhaite créer des gabarits de checklists
+Alex souhaite créer des Gabarits de Checklists.
 
-1. [Création d'un gabarit "à la main"](#alex-1)
-2. [Création d'un gabarit à partir d'un document existant](#alex-2)
-3. [Modification d'un gabarit](#alex-3)
-4. [Suppression d'un gabarit](#alex-4)
-5. [Duplication d'un gabarit de son profil vers un groupe](#alex-5)
-6. [Partage d'un gabarit](#alex-6)
+Le Dashboard affiche une liste des Gabarits disponibles. En plus du bouton "Créer une Checklist" sur chaque Gabarit, Alex voit un bouton "Modifier le Gabarit", "Copier le Gabarit" et "Supprimer le Gabarit". Alex voit aussi deux boutons : "Ajouter un Gabarit" et "Ajouter un Référentiel".
+
+1. [Création d’un gabarit "à la main"](#alex-1)
+2. [Création d’un gabarit à partir d’un document existant](#alex-2)
+3. [Modification d’un gabarit](#alex-3)
+4. [Suppression d’un gabarit](#alex-4)
+5. [Copie / Duplication d’un gabarit](#alex-5)
+6. [Partage d’un gabarit](#alex-6)
 7. [Gestion des Notations](#alex-7)
+8. [Gestion des Schémas](#alex-8)
 
-### <a id="alex-1">1.</a> Création d'un gabarit "à la main"
+### <a id="alex-1">1.</a> Création d’un gabarit "à la main"
 
-### <a id="alex-2">2.</a> Création d'un gabarit à partir d'un document existant
+La page de création d’un gabarit "à la main" est accédée en cliquant sur le bouton "Ajouter un Gabarit", et elle présente :
 
-### <a id="alex-3">3.</a> Modification d'un gabarit
+- un champ "Nom du Gabarit"
+- un champ "Description"
+- un bouton "Éditer le Schéma"<sup>voir [Alex:8](#alex-8)</sup>
+- un bouton "Éditer les Notations"<sup>voir [Alex:7](#alex-7)</sup>
 
-### <a id="alex-4">4.</a> Suppression d'un gabarit
+Une liste de critères qui présente
+- le numéro/ID du critère
+- le nom du critère
+- un bouton "Modifier le Critère"
+- un bouton "Dupliquer le Critère"
+- un bouton "Supprimer le Critère"
+En l’absence de critères, cette liste est vide.
 
-### <a id="alex-5">5.</a> Duplication d'un gabarit de son profil vers un groupe
+Sous la liste il y a un bouton "Nouveau critère". Au clic de ce bouton, on voit apparaitre un dialogue qui liste :
 
-### <a id="alex-6">6.</a> Partage d'un gabarit
+- un champ numéro/ID du critère
+- un champ nom du critère
+- un champ description du critère
+- tous les autres champs décrits dans le Schéma<sup>voir [Alex:8](#alex-8)</sup>
+- un bouton Annuler (fermeture du dialogue sans ajout de nouveau critère)
+- un bouton Valider (enregistrement et ajout du nouvel critère, et fermeture du dialogue)
+
+Le même dialogue apparait au clic du bouton "Modifier le critère" (avec les champs remplis par les valeurs existantes).
+
+Au clic du bouton "Dupliquer le critère", le même dialogue apparait. Le titre du nouveau critère est "Copie de *nom du critère d’origine*". Si l’ID est numérique, il est augmenté d’1 (ou plus proche valeur possible). Le reste est identique aux valeurs du Critère d’origine.
+
+Au clic du bouton "Supprimer le critère", un dialogue de confirmation apparait.
+
+### <a id="alex-2">2.</a> Création d’un gabarit à partir d’un document existant
+
+Alex souhaite utiliser un Référentiel (ensemble de critères) au format CSV (Voir compatibilité XLSX/ODS en évolution), pour pouvoir générer ses gabarits.
+
+La page de "Ajout d'un Référentiel" est accédée en cliquant sur le bouton "Ajouter un Référentiel", et elle affiche :
+
+- un champ "Nom du Référentiel"
+- un champ "Uploader le Référentiel"
+
+(Story potentiellement compliquée, avec gestion de référentiel qui pourra être à l’origine de plusieurs Gabarits, selon une tri par colonne Catégorie ou par tag dans colonne Tags spécifique)
+
+### <a id="alex-3">3.</a> Modification d’un gabarit
+
+Au clic du bouton "Modifier le Gabarit", Alex peut ajouter/modifier/dupliquer/supprimer des critères<sup>voir [Alex:2](#alex-2)</sup>, modifier les champs annexes (Nom, Description, Schéma<sup>voir [Alex:8](#alex-8)</sup>, Notation<sup>voir [Alex:7](#alex-7)</sup>).
+
+### <a id="alex-4">4.</a> Suppression d’un gabarit
+
+Lors du clic sur le bouton "Supprimer le Gabarit" (dans la liste des Gabarits ou sur la page du Gabarit), un message apparait pour confirmer la suppression. Après validation, la liste de Gabarits s’affiche avec un message pour confirmer que la suppression s’est bien faite. 
+
+(voir si il est pertinent d’ajouter un bouton "annuler" pour remplacer le dialogue de confirmation de suppression)
+
+### <a id="alex-5">5.</a> Copie / Duplication d’un gabarit
+
+Au clic du bouton "Copier le Gabarit", un dialogue s’affiche pour demander vers où le copier. Ce choix comprend tous les groupes auxquels appartient Alex, ainsi que son espace personnel, l’espace d’origine du Gabarit est indiqué comme tel. Si l’emplacement sélectionné est l’espace d’origine du Gabarit, le bouton de confirmation n’est plus "Copier" mais "Dupliquer".
+
+Après confirmation du dialogue, le nouveau Gabarit est affiché, accompagné d’un message de confirmation de la copie/duplication. En cas de copie dans un nouvel espace (groupe ou espace personnel), le Gabarit garde le même nom. En cas de duplication dans le même espace, le Gabarit a pour nom "*nom original* copie *numéro de la copie*".
+
+### <a id="alex-6">6.</a> Partage d’un gabarit
+
+Idem [Noor:5](#noor-5)
 
 ### <a id="alex-7">7.</a> Gestion des Notations
 
-- Conformité totale
-- Conformité suffisante
-- Conformité insuffisante
-- Conformité négative
+Chaque Gabarit peut avoir une notation spécifique. Selon le besoin (du Référentiel originel ou des Checklists finales), Alex peut paramétrer la notation.
+
+Le service propose plusieurs Notations par défaut. Les notations  peuvent être Créées /t Dupliquées / Supprimées (si pas par défaut) / Modifiées (si pas par défaut).
+
+#### Exemples de Notations :
+
+- binaire : **OK** / **NOK** (*pass* / *fail*)
+- **C** / **NC** / **NA** / **NT** / **I** (Conforme / Non Conforme / Non Applicable / Non Testé / Indéterminé)
+- notation numérique sur 5…
+
+#### Chaque "Note" (OK, NA, 0/5…) doit avoir :
+
+- une dénomination abrégée (ou symbole / emoji)
+- une dénomination longue
+- une couleur
+- un indice de seuil (conformité nulle / totale / non renseignée / suffisante)
+
+#### Indice de seuil
+
+L'indice de seuil permet d'indiquer le statut de la Note par rapport au reste de la Notation, une seule Note peut avoir l'indice *conformité nulle* ou *conformité totale*, le reste des Notes peuvent ne pas avoir d'indice. L'indice de seuil *conformité suffisante* donne la possibilité de permettre qu'un Critère qui n'a pas une note *conformité totale* ne rende pas une Checklist *non conforme*.
+
+Un Critère qui reçoit une Note ayant un indice *conformité nulle* va rendre le statut de la Checklist *non conforme*.
+
+Un Critère qui reçoit une Note ayant un indice *conformité suffisante* ne rendra pas le statut de la Checklist *non conforme*. C'est à appliquer par exemple à la Note "Non Applicable" — la vérification n'indique pas de réussite, mais pas de non-conformité.
+
+### <a id="alex-8">8.</a> Gestion des Schémas
+
+Pour la notation d'une Checklist, la personne qui note (Noor) peut avoir besoin de champs spécifiques qui vont l'aider. Par exemple, un champ *Test* pour décrire le processus de test, un champ *Screenshot* pour avoir un aperçu graphique…
+
+Alex peut ajouter ou supprimer ces champs en fonction du besoin. Cet ensemble de champs est un Schéma. Un Schéma s'applique à un Gabarit, plusieurs Gabarits peuvent se baser sur le même Schéma.
+
+Le service propose plusieurs Schémas par défaut, les Schémas peuvent être Créés / Dupliqués / Supprimés (si pas par défaut) / Modifiés (si pas par défaut).
+
+#### Création ou Modification d'un Schéma
+
+La liste des Champs se présente sous forme de colonne, chaque ligne affiche
+
+- le nom du Champ
+- le type de Champ
+- un bouton "Modifier ce Champ"
+- un bouton "Supprimer ce Champ"
+- une poignée de réorganisation du Champ
+
+Sous cette liste est affiché un bouton "Ajouter un champ". Au clic de ce bouton, un dialogue apparait, avec un choix de type de champ et un choix de nom de champ.
+
+Les types de champs disponibles sont :
+
+- texte long
+- texte court
+- fichier joint
+
+(voir si on ajoute des champs plus précis)
 
 ---
 
