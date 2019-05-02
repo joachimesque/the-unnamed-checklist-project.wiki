@@ -1,3 +1,5 @@
+Pour bien identifier et décomposer les besoins, j’ai identifié trois personnes différentes qui chacunes porteront un nom, et un profil type. Ces profils pourront être cumulés par une personne, et ne doivent pas être cloisonnés—la personne qui crée les templates de checklist pourra être amenée à remplir celles-ci, et/ou administrer les groupes, etc.
+
 - [Noor, checklist checker](#noor)
 - [Alex, template maker](#alex)
 - [Charlie, user & group manager](#charlie)
